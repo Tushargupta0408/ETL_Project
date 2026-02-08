@@ -1,0 +1,23 @@
+# --- Python Specific ---
+# Ignore the Python cache folder shown in your 'etl' directory
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore the virtual environment folder
+venv/
+ENV/
+env/
+
+# --- Environment & Secrets ---
+# In case you create a .env file later for API keys or DB credentials
+.env
+.flaskenv
+secrets.json
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
